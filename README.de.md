@@ -40,7 +40,7 @@ Wir ergreifen angemessene Maßnahmen zum Schutz der Nutzerdaten. Dennoch ist kei
 
 ### Kontakt
 
-Bei Fragen zum Datenschutz wende dich über das GitHub-Profil [blgymtr](https://github.com/blgymtr) an den Entwickler.
+Bei Fragen zum Datenschutz wende dich an: [github.com/blgymtr](mailto:github.com/blgymtr)
 
 ---
 

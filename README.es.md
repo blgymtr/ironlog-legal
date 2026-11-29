@@ -40,7 +40,7 @@ Tomamos medidas razonables para proteger los datos de los usuarios. Sin embargo,
 
 ### Contacto
 
-Para preguntas sobre privacidad, contacta con el desarrollador a través del perfil de GitHub [blgymtr](https://github.com/blgymtr).
+Para preguntas sobre privacidad, contacta con: [github.com/blgymtr](mailto:github.com/blgymtr)
 
 ---
 

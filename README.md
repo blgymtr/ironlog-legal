@@ -40,7 +40,7 @@ We take reasonable measures to protect user data. However, no internet transmiss
 
 ### Contact
 
-For privacy-related questions, contact the developer through the GitHub profile [blgymtr](https://github.com/blgymtr).
+For privacy-related questions, contact: [github.com/blgymtr](mailto:github.com/blgymtr)
 
 ---
 
