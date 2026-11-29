@@ -6,6 +6,38 @@
 
 This repository contains the legal documents for IronLog.
 
+## Why it exists
+
+An app with auto-renewable subscriptions needs a public privacy policy and terms of use before it can be reviewed by the App Store. IronLog, a workout and RIR tracking app, keeps its legal text in a repository so it has a fixed public address and a visible revision history.
+
+## What it does
+
+- Holds the IronLog privacy policy in `index.md`: workout and body data, preferences, local SQLite storage with no cloud sync, and the third-party services RevenueCat and Apple.
+- Summarises the privacy policy and the terms of use below: subscriptions, refunds handled by Apple, a medical disclaimer and a limitation of liability.
+- Links to Apple's standard EULA.
+
+## What it is good for
+
+- Providing the privacy and terms URLs required for an auto-renewable subscription app.
+- Users who want to know what the app collects and how subscriptions work.
+- Keeping legal wording under version control so changes can be reviewed.
+- A starting point for similar fitness apps that only need a short, plain policy.
+
+## Ideas for future work
+
+- Move the terms of use into their own page; today they exist only in this README.
+- Keep the README text and `index.md` in sync: the README mentions anonymous analytics and crash reports, while the page describes local-only storage.
+- Add a support page and a Pages configuration so the site has a landing page.
+- Add a last-updated date to the README policy, as `index.md` already has.
+- Translate the policy into the languages the app is offered in.
+- Add a link checker for the external policy URLs.
+
+## Screenshots
+
+![Privacy policy page of IronLog](docs/images/privacy-page.png)
+
+*The top of the IronLog privacy policy page: introduction, information collected, data storage and third-party services.*
+
 ## Privacy Policy
 
 IronLog respects your privacy.

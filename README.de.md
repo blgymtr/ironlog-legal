@@ -6,6 +6,38 @@
 
 Dieses Repository enthält die rechtlichen Dokumente für IronLog.
 
+## Warum es das gibt
+
+Eine App mit automatisch verlängerten Abonnements braucht eine öffentliche Datenschutzerklärung und Nutzungsbedingungen, bevor der App Store sie prüft. IronLog, eine App für Trainings- und RIR-Protokolle, hält den Rechtstext in einem Repository, damit er eine feste öffentliche Adresse und eine sichtbare Änderungshistorie hat.
+
+## Was es macht
+
+- Enthält die IronLog-Datenschutzerklärung in `index.md`: Trainings- und Körperdaten, Einstellungen, lokale SQLite-Speicherung ohne Cloud-Sync und die Drittanbieter RevenueCat und Apple.
+- Fasst unten Datenschutzerklärung und Nutzungsbedingungen zusammen: Abonnements, von Apple abgewickelte Rückerstattungen, medizinischer Hinweis und Haftungsbeschränkung.
+- Verweist auf Apples Standard-EULA.
+
+## Wofür es gut ist
+
+- Bereitstellung der Datenschutz- und Bedingungs-URLs, die für eine App mit verlängerbarem Abonnement nötig sind.
+- Nutzer, die wissen wollen, was die App erhebt und wie die Abonnements funktionieren.
+- Den Rechtstext unter Versionskontrolle halten, damit Änderungen nachvollziehbar sind.
+- Ausgangspunkt für ähnliche Fitness-Apps, die nur eine kurze, klare Erklärung brauchen.
+
+## Ideen für die Zukunft
+
+- Die Nutzungsbedingungen auf eine eigene Seite auslagern; sie stehen bisher nur in dieser README.
+- README-Text und `index.md` abgleichen: Die README nennt anonyme Analysen und Absturzberichte, die Seite beschreibt rein lokale Speicherung.
+- Eine Support-Seite und eine Pages-Konfiguration ergänzen, damit die Website eine Startseite hat.
+- Der README-Erklärung ein Datum der letzten Aktualisierung geben, wie es `index.md` schon hat.
+- Die Erklärung in die Sprachen übersetzen, in denen die App angeboten wird.
+- Einen Link-Checker für die externen Erklärungs-URLs ergänzen.
+
+## Screenshots
+
+![Datenschutzseite von IronLog](docs/images/privacy-page.png)
+
+*Der Beginn der IronLog-Datenschutzseite: Einleitung, erhobene Informationen, Datenspeicherung und Drittanbieter.*
+
 ## Datenschutzerklärung
 
 IronLog respektiert deine Privatsphäre.
