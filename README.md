@@ -1,3 +1,7 @@
+<p align="center"><img src="assets/icon.svg" width="96" height="96" alt="IronLog"></p>
+
+**English** · [Français](README.fr.md) · [Español](README.es.md) · [Deutsch](README.de.md)
+
 # IronLog Legal
 
 This repository contains the legal documents for IronLog.
@@ -36,9 +40,7 @@ We take reasonable measures to protect user data. However, no internet transmiss
 
 ### Contact
 
-For privacy-related questions:
-
-[github.com/blgymtr](mailto:github.com/blgymtr)
+For privacy-related questions, contact the developer through the GitHub profile [blgymtr](https://github.com/blgymtr).
 
 ---
 
