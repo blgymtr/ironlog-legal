@@ -37,4 +37,4 @@ The app is not intended for children under 13.
 
 ### 8. Contact
 
-Email: github.com/blgymtr
+Contact: [GitHub Issues](https://github.com/blgymtr/ironlog-legal/issues)

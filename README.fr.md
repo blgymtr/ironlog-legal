@@ -40,7 +40,7 @@ Nous prenons des mesures raisonnables pour protéger les données des utilisateu
 
 ### Contact
 
-Pour toute question relative à la confidentialité, contactez : [github.com/blgymtr](mailto:github.com/blgymtr)
+Pour toute question relative à la confidentialité, contactez : [GitHub Issues](https://github.com/blgymtr/ironlog-legal/issues)
 
 ---
 
